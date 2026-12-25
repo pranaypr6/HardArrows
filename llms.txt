@@ -14,6 +14,7 @@
 
 ## Pages
 
+- https://play.google.com/store/apps/details?id=com.hardarrows.game : Hard Arrows: Arrow Puzzle on Google Play (Android)
 - https://pranaypr6.github.io/HardArrows/ : what the game is, the pieces, questions
 - https://pranaypr6.github.io/HardArrows/play.html : arrow puzzle online, 24 levels playable in any browser, free, no download (also in 16 other languages, for example /es/, /hi/, /ja/)
 - https://pranaypr6.github.io/HardArrows/hardest-arrow-puzzle.html : five brutal boards to play, with exact odds

@@ -5,8 +5,8 @@
 - How is it different from other arrow puzzle games? The boards are small and hard, instead of huge and easy. The whole board fits on the screen, so there is no zooming. And there are pieces that change the board while you play: switches that turn arrows around, mirrors, stones, ice, doors, keys, and arrows that must leave in time.
 - Is it really hard? It starts easy and gets hard. The levels were chosen by a computer that plays like a careful person: a level only counts as hard when looking one or two moves ahead is not enough. There are also 16 brutal levels you can skip.
 - Can I play it offline? Yes. All levels and the daily puzzles are inside the app and work without internet.
-- What does it cost, and are there ads? It is free and has ads. The first two hints have no ad, and after that a hint plays a short one. There are no lives and no timer, and no ad appears in the middle of a level unless you ask for a hint.
-- What happens when I am stuck? Undo is always free. A hint takes you back to the last point where the board can still be cleared, and then shows the next three arrows.
+- What does it cost, and are there ads? It is free and has ads. The first two hints have no ad, and after that a hint plays a short one. There are no lives and no timer, and no ad appears in the middle of a level unless you ask for a hint or a skip.
+- What happens when I am stuck? Undo is always free. A hint takes you back to the last point where the board can still be cleared, and then shows the next three arrows. After two tries you can also skip the level with a short ad and come back to it later.
 - Is there a daily puzzle? Yes, a new board every day, easy on Monday and hard on Sunday. You can also play it in the browser.
 
 ## Pages

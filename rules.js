@@ -28,18 +28,35 @@ Board.prototype = {
   free(i, o) { return !this.gone[i] && !this.frozen(i) && this.path(i, o).ok; },
   moves() { const o = this.occupied(); return this.arrows.map((_, i) => i).filter(i => this.free(i, o)); },
   take(i) {
-    this.past.push({cells: this.cells.slice(), gone: this.gone.slice(), stones: this.stones.slice(), n: this.n, sides: this.mirrors.map(m => m.side)});
+    this.past.push({i, cells: this.cells.slice(), gone: this.gone.slice(), stones: this.stones.slice(), n: this.n, sides: this.mirrors.map(m => m.side)});
     this.path(i).mirrors.forEach(k => { this.mirrors[k].side = 1 - this.mirrors[k].side; });
     this.gone[i] = true; this.n++;
     const c = this.cells[i], e = c[c.length - 1], d = this.dir(i);
     if (this.arrows[i].kind === 'stone') this.stones.push([e[0] + d[0], e[1] + d[1]]);
     if (this.arrows[i].kind === 'switch') this.cells = this.cells.map((q, j) => this.arrows[j].striped && !this.gone[j] ? q.slice().reverse() : q);
   },
+  get took() { return this.past.map(p => p.i); },
   undo() {
     const p = this.past.pop(); if (!p) return false;
     this.cells = p.cells; this.gone = p.gone; this.stones = p.stones; this.n = p.n; this.mirrors.forEach((m, k) => { m.side = p.sides[k]; }); return true;
   },
   late() { return this.arrows.some((a, i) => a.limit > 0 && !this.gone[i] && this.n >= a.limit); },
   done() { return !this.gone.includes(false); },
+  /* An order that clears the board from here: a list of arrows, null when there is none, undefined when it took too long. */
+  solve(budget = 40000) {
+    const dead = new Set(); let left = budget;
+    const go = () => {
+      if (this.done()) return [];
+      if (--left < 0) return undefined;
+      const key = this.gone.map(g => g ? 1 : 0).join('') + this.mirrors.map(m => m.side).join('') + this.stones.map(at).sort().join();
+      if (dead.has(key)) return null;
+      for (const i of this.moves().sort((a, b) => (this.arrows[a].limit || 99) - (this.arrows[b].limit || 99))) {
+        this.take(i); const r = this.late() ? null : go(); this.undo();
+        if (r) return [i, ...r]; if (r === undefined) return undefined;
+      }
+      dead.add(key); return null;
+    };
+    return this.late() ? null : go();
+  },
 };
 if (typeof module !== 'undefined') module.exports = Board;

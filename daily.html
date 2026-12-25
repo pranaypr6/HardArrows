@@ -4,16 +4,19 @@
 <meta name="description" content="A new arrow puzzle every day, in your browser. Tap the arrows out in the right order. Easy on Monday, hard on Sunday.">
 <link rel="canonical" href="https://pranaypr6.github.io/HardArrows/daily.html"><meta property="og:url" content="https://pranaypr6.github.io/HardArrows/daily.html"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.png"><meta property="og:title" content="Which arrow goes first?"><meta property="og:description" content="Today's arrow puzzle. One board, one right way to think. Can you clear it?"><meta property="og:image" content="https://pranaypr6.github.io/HardArrows/feature.png"><meta name="theme-color" content="#fdf7ec">
 <link rel="stylesheet" href="site.css"></head>
-<body><main class="play">
+<body data-mode="daily" data-base=""><main class="play">
 <p class="top"><a href="./">Hard Arrows</a></p>
 <h1 id="title">Today's arrow puzzle</h1><p id="sub">Tap an arrow. It flies out if its way is clear.</p>
 <p id="rules"></p>
 <div class="tray"><canvas id="board" role="img" aria-label="The puzzle board"></canvas>
-<div id="won" hidden><strong>Clear!</strong><span id="days"></span><a class="b" href="./">120 more levels in the app</a></div></div>
+<div id="won" hidden><strong>Clear!</strong><span id="days"></span><a class="b" href="play.html">24 more levels</a></div></div>
 <p id="tip" aria-live="polite">Hold an arrow to see its path</p>
-<div class="row"><button id="undo">Undo</button><button id="again">Again</button><button id="share" class="hot">Share</button></div>
+<div class="row"><button id="undo">Undo</button><button id="again">Again</button><button id="hint" class="hot">Hint</button></div>
+<div class="row"><button id="share">Share</button></div>
 <noscript><p>The puzzle needs JavaScript.</p></noscript>
 <section><h2>How to play</h2><p>Every arrow flies straight ahead, in the direction it points. If anything stands in its way, it stays. Take them out in the right order until the board is empty. Go wrong and no arrow can move at the end: undo and think again.</p>
 <p>A new board comes at midnight, your time. Mondays are easy, Sundays are hard. Your streak is kept in this browser only. Nothing is sent anywhere.</p>
+<p>Want more? <a href="play.html">Play 24 levels online</a>, or try <a href="hardest-arrow-puzzle.html">the hardest arrow puzzle</a>.</p>
 <p>Stuck? Read <a href="how-to-solve-arrow-puzzles.html">how to solve arrow puzzles</a>.</p></section>
-</main><script src="rules.js"></script><script src="daily.js"></script></body></html>
+<p class="get"><b>120 levels in the app</b><br><!--app--><span class="b wait">The app: coming soon to Google Play</span><!--/app--></p>
+</main><!--words--><script type="application/json" id="t">{"n_switch": "Switch", "n_mirror": "Mirror", "n_stone": "Stone", "n_hurry": "Hurry", "n_door": "Doors", "n_ice": "Ice", "n_key": "Key", "n_all": "All together", "n_day": "Today", "r_": "Tap an arrow. It flies out if its way is clear", "r_hurry": "Must leave before its number reaches 0", "r_stone": "Drops a stone on the ringed square", "r_switch": "When it leaves, striped arrows turn around", "r_mirror": "Turns an arrow, then swings the other way", "r_ice": "Frozen until its number reaches 0", "r_door": "Doors open or shut each time an arrow leaves", "r_key": "Opens every lock when it leaves", "r_all": "Every piece on one board", "r_send": "Send every arrow off the board", "g_brutal": "Brutal", "g_easy": "Easy", "g_normal": "Normal", "g_tricky": "Tricky", "g_hard": "Hard", "g_veryhard": "Very hard", "n_solved": "%d solved", "hold": "Hold an arrow to see its path", "frozen": "Frozen: %d more must leave first.", "blocked": "Blocked. Clear its way first.", "went_back": "Went back %d steps, to where it can still be won.", "went_back1": "Went back 1 step, to where it can still be won.", "no_hints": "No hints", "with_hints": "With %d hints", "with_hints1": "With 1 hint", "level": "Level %d", "late": "An orange arrow ran out of time. Undo.", "nomove": "No arrow can move. Undo, and think again.", "go": "This arrow can go now.", "share_text": "I cleared level %d of this arrow puzzle. Can you?", "copied": "Copied. Paste it to a friend."}</script><!--/words--><script src="rules.js"></script><script src="game.js"></script></body></html>

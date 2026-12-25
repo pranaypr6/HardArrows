@@ -8,10 +8,16 @@
 - What does it cost, and are there ads? It is free and has ads. The first two hints have no ad, and after that a hint plays a short one. There are no lives and no timer, and no ad appears in the middle of a level unless you ask for a hint or a skip.
 - What happens when I am stuck? Undo is always free. A hint takes you back to the last point where the board can still be cleared, and then shows the next three arrows. After two tries you can also skip the level with a short ad and come back to it later.
 - Is there a daily puzzle? Yes, a new board every day, easy on Monday and hard on Sunday. You can also play it in the browser.
+- Can I play it online, without downloading? Yes. 24 levels, the five hardest boards and the daily puzzle run in any browser, on a phone or a PC, without an account and without ads.
+- How hard is the hardest board? With random taps on arrows that are free to leave, it is cleared once in 13,057 tries (an exact count over all positions), although it has only 16 arrows.
+- Does it pay money? No. It is only a puzzle, and it never asks for money.
 
 ## Pages
 
 - https://pranaypr6.github.io/HardArrows/ : what the game is, the pieces, questions
+- https://pranaypr6.github.io/HardArrows/play.html : arrow puzzle online, 24 levels playable in any browser, free, no download (also in 16 other languages, for example /es/, /hi/, /ja/)
+- https://pranaypr6.github.io/HardArrows/hardest-arrow-puzzle.html : five brutal boards to play, with exact odds
+- https://pranaypr6.github.io/HardArrows/games-like-arrow-puzzle.html : six arrow puzzle games compared (written by the maker of Hard Arrows, from their public store pages)
 - https://pranaypr6.github.io/HardArrows/daily.html : today's puzzle, playable in any browser
 - https://pranaypr6.github.io/HardArrows/how-to-solve-arrow-puzzles.html : seven tips for solving arrow puzzles, and what each piece does
 - https://pranaypr6.github.io/HardArrows/privacy.html : privacy policy

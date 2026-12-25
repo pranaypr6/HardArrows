@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily arrow puzzle: play today's board | Hard Arrows</title>
+<meta name="description" content="A new arrow puzzle every day, in your browser. Tap the arrows out in the right order. Easy on Monday, hard on Sunday.">
+<link rel="canonical" href="https://pranaypr6.github.io/HardArrows/daily.html"><meta property="og:url" content="https://pranaypr6.github.io/HardArrows/daily.html"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.png"><meta property="og:title" content="Which arrow goes first?"><meta property="og:description" content="Today's arrow puzzle. One board, one right way to think. Can you clear it?"><meta property="og:image" content="https://pranaypr6.github.io/HardArrows/feature.png"><meta name="theme-color" content="#ffd66b">
+<link rel="stylesheet" href="site.css"></head>
+<body><main class="play">
+<p class="top"><a href="./">Hard Arrows</a></p>
+<h1 id="title">Today's arrow puzzle</h1><p id="sub">Tap an arrow. It flies out if its way is clear.</p>
+<p id="rules"></p>
+<div class="tray"><canvas id="board" role="img" aria-label="The puzzle board"></canvas>
+<div id="won" hidden><strong>Clear!</strong><span id="days"></span><a class="b" href="./">120 more levels in the app</a></div></div>
+<p id="tip" aria-live="polite">Hold an arrow to see its path</p>
+<div class="row"><button id="undo">Undo</button><button id="again">Again</button><button id="share" class="hot">Share</button></div>
+<noscript><p>The puzzle needs JavaScript.</p></noscript>
+<section><h2>How to play</h2><p>Every arrow flies straight ahead, in the direction it points. If anything stands in its way, it stays. Take them out in the right order until the board is empty. Go wrong and no arrow can move at the end: undo and think again.</p>
+<p>A new board comes at midnight, your time. Mondays are easy, Sundays are hard. Your streak is kept in this browser only. Nothing is sent anywhere.</p>
+<p>Stuck? Read <a href="how-to-solve-arrow-puzzles.html">how to solve arrow puzzles</a>.</p></section>
+</main><script src="rules.js"></script><script src="daily.js"></script></body></html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pranaypr6.github.io/HardArrows/sitemap.xml
